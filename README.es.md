@@ -2,13 +2,13 @@
 
 [![IA privada lista](guia/assets/banner-es.jpg)](https://inematds.github.io/ia-privada-pronta/guia/es/)
 
-**🇧🇷 [Português](../../README.md) · 🇺🇸 [English](../../README.en.md) · 🇪🇸 [Español](README.es.md)**
+**🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
 [🎬 Video: conversa con tu IA sin internet (audio en portugués).](https://www.youtube.com/watch?v=TJ9omYZdIrE)
 
 Guía completa: https://inematds.github.io/ia-privada-pronta/guia/es/
 
-**Validación real en Linux:** se confirmó la ejecución sin red externa, la conversación con contexto y el cierre de los procesos propios. Pasaron las 14 pruebas de software. El modelo ligero se equivocó en el ejercicio de cálculo del documento; el resultado está registrado, sin cambiar la respuesta correcta. Consulta [los resultados completos](../../verificacao/STATUS.md).
+**Validación real en Linux:** se confirmó la ejecución sin red externa, la conversación con contexto y el cierre de los procesos propios. Pasaron las 14 pruebas de software. El modelo ligero se equivocó en el ejercicio de cálculo del documento; el resultado está registrado, sin cambiar la respuesta correcta. Consulta [los resultados completos](verificacao/STATUS.md).
 
 ## Qué es
 
@@ -81,7 +81,7 @@ python3 ia.py verificar
 
 La verificación envía una pregunta real al modelo (`17 + 25`) y espera `42`. Guarda el resultado en `.estado/verificacao.json`, con el digest de los pesos, los tokens generados y las interfaces de red. El código de salida 0 significa que ese caso pasó; 1 indica una respuesta distinta; 2 indica un error de preparación o ejecución. Una respuesta correcta no demuestra competencia general ni ausencia de negativas.
 
-Lee también [verificacao/STATUS.md](../../verificacao/STATUS.md): distingue las pruebas de software de la inferencia realmente ejecutada. La respuesta correcta de un segundo ejercicio está en `exemplos/documento-ficticio.txt`.
+Lee también [verificacao/STATUS.md](verificacao/STATUS.md): distingue las pruebas de software de la inferencia realmente ejecutada. La respuesta correcta de un segundo ejercicio está en `exemplos/documento-ficticio.txt`.
 
 ## Qué significa cada elección
 

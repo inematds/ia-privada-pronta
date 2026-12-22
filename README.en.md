@@ -2,13 +2,13 @@
 
 [![Private AI Ready](guia/assets/banner-en.jpg)](https://inematds.github.io/ia-privada-pronta/guia/en/)
 
-**🇧🇷 [Português](../../README.md) · 🇺🇸 [English](README.md) · 🇪🇸 [Español](../es/)**
+**🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
 [🎬 Video: talk to your AI without internet (audio in Portuguese).](https://www.youtube.com/watch?v=TJ9omYZdIrE)
 
 Full guide: https://inematds.github.io/ia-privada-pronta/guia/en/
 
-**Real Linux validation:** execution without external network access, a conversation with context, and shutdown of the dedicated processes were confirmed. All 14 software tests passed. The lightweight model got the document calculation wrong; the result is recorded without changing the answer key. See [the full results](../../verificacao/STATUS.md).
+**Real Linux validation:** execution without external network access, a conversation with context, and shutdown of the dedicated processes were confirmed. All 14 software tests passed. The lightweight model got the document calculation wrong; the result is recorded without changing the answer key. See [the full results](verificacao/STATUS.md).
 
 ## What it is
 
@@ -81,7 +81,7 @@ python3 ia.py verificar
 
 The check sends a real question to the model (`17 + 25`) and expects `42`. It saves the result to `.estado/verificacao.json`, including the weights digest, generated tokens, and network interfaces. Exit code 0 means this case passed; 1 indicates a different answer; 2 indicates a setup/execution error. A correct answer does not prove general competence or absence of refusals.
 
-Also read [verificacao/STATUS.md](../../verificacao/STATUS.md): it distinguishes software tests from inference actually run. The answer key for a second exercise is in `exemplos/documento-ficticio.txt`.
+Also read [verificacao/STATUS.md](verificacao/STATUS.md): it distinguishes software tests from inference actually run. The answer key for a second exercise is in `exemplos/documento-ficticio.txt`.
 
 ## What each choice means
 
