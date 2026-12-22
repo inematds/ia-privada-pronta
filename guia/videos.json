@@ -1,0 +1,25 @@
+{
+ "versao": 1,
+ "videos": [
+  {
+   "id": "nZ6OIQw-c4E",
+   "tipo": "short",
+   "formato": "9:16",
+   "idioma": "pt",
+   "titulo": "Sua conversa com a IA vai para uma empresa? IA privada pronta roda no seu computador, grát #shorts",
+   "data": "2026-12-21",
+   "canal": "",
+   "fonte": "auto"
+  },
+  {
+   "id": "TJ9omYZdIrE",
+   "tipo": "explicativo",
+   "formato": "16:9",
+   "idioma": "pt",
+   "titulo": "",
+   "data": "2026-12-21",
+   "canal": "",
+   "fonte": "manual"
+  }
+ ]
+}
