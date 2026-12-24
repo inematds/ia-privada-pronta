@@ -50,6 +50,34 @@ python3 ia.py conversar
 
 Na conversa, digite `/limpar` para reiniciar o contexto e `/sair` para encerrar. O kit conserva apenas algumas mensagens recentes em memória e não salva histórico. Ao sair, descarrega o modelo e encerra somente sua instância e seus processos filhos. O terminal ou o sistema operacional ainda podem registrar o que aparece na tela.
 
+## Quanto custa
+
+O guia e o kit são gratuitos. A IA roda no seu computador, sem assinatura, sem chave e sem cobrança por uso. Você precisa ter um computador com memória suficiente (8 GB de RAM recomendados) e internet para baixar o modelo, cerca de 2 GB.
+
+- **🧠 IA:** Não usa IA de assinatura e não gasta limite de plano. Quem responde é um modelo local, usando a memória e o processador do seu computador.
+- **⚙️ Programa, sem IA:** O Python abre o Ollama, confere o modelo, envia seus pedidos dentro da própria máquina e encerra tudo no fim. No Linux, também pode bloquear a rede.
+
+## O que vem no kit
+
+Este kit serve para você conversar com uma IA que roda no seu próprio computador, sem mandar cada pedido a uma empresa de IA. Para isso, você recebe:
+
+**As peças principais**
+
+- **[Programa de conversa](ia.py)**: abre a conversa no terminal, lembra as mensagens recentes e não salva o histórico.
+- **[Preparação e diagnóstico](ia.py)**: mostra se o Ollama foi encontrado e baixa pela internet o modelo, que é o arquivo da IA.
+- **[Pergunta única ou por arquivo](ia.py)**: lê uma pergunta ou um arquivo de texto de até 12 mil caracteres e mostra a resposta da IA.
+- **[Verificação com pergunta real](ia.py)**: faz uma conta simples à IA, confere a resposta e salva um recibo no seu computador.
+- **[Modo Linux sem rede](sem-rede.sh)**: bloqueia a internet só para esta conversa; o resto do computador segue conectado.
+- **[Perfil do modelo](perfil.json)**: define qual IA é usada, o tamanho das respostas e o código que barra uma troca do modelo sem aviso.
+
+**O que vem junto**
+
+- **[Atalhos para Windows](conversar.cmd)**: abrem a preparação e a conversa com dois cliques, sem digitar comandos; ainda não foram testados no Windows.
+- **[Textos de exemplo](exemplos)**: trazem um primeiro pedido pronto e um documento inventado, com a resposta certa para você comparar.
+- **[Resultados do teste real](verificacao/STATUS.md)**: mostram o que a IA acertou e errou no Linux, incluindo a conta que ela errou num documento.
+- **[Contrato do kit](docs/CONTRATO.md)**: explica o que o kit faz com seus dados e contra o que ele não protege, como vírus e gravação de tela.
+- **[Testes do programa](tests/test_kit.py)**: conferem 14 comportamentos com uma IA simulada, como recusar modelo remoto e resposta vazia.
+
 ## Linux: conversa com a rede bloqueada para o processo
 
 Depois de preparar os pesos, instale os dois recursos do sistema, se faltarem:

@@ -50,6 +50,34 @@ python3 ia.py conversar
 
 In the conversation, type `/limpar` to reset the context and `/sair` to exit. The kit keeps only a few recent messages in memory and does not save chat history. When you exit, it unloads the model and shuts down only its own instance and child processes. The terminal or operating system may still record what appears on screen.
 
+## How much it costs
+
+The guide and the kit are free. The AI runs on your own computer, with no subscription, no key, and no usage fees. You need a computer with enough memory (8 GB of RAM recommended) and internet to download the model, about 2 GB.
+
+- **🧠 AI:** It doesn't use a subscription AI and doesn't count against any plan limit. The answers come from a local model, using your computer's memory and processor.
+- **⚙️ Software, no AI:** Python opens Ollama, checks the model, sends your requests within your own machine, and shuts everything down at the end. On Linux, it can also block network access.
+
+## What’s in the kit
+
+This kit helps you chat with an AI that runs on your own computer, without sending each request to an AI company. Here’s what you get:
+
+**The main parts**
+
+- **[Chat program](ia.py)**: opens the chat in the terminal, remembers recent messages, and does not save the history.
+- **[Setup and diagnostics](ia.py)**: shows whether Ollama was found and downloads the model, which is the AI's file, from the internet.
+- **[Single question or file](ia.py)**: reads a question or a text file of up to 12,000 characters and shows the AI's answer.
+- **[Check with a real question](ia.py)**: asks the AI a simple math problem, checks the answer, and saves a receipt on your computer.
+- **[Linux mode without network access](sem-rede.sh)**: blocks network access for this chat only; the rest of the computer stays connected.
+- **[Model profile](perfil.json)**: sets which AI is used, the length of the answers, and the code that stops the model from being swapped without notice.
+
+**What else is included**
+
+- **[Windows shortcuts](conversar.cmd)**: open the setup and the chat with a double-click, with no commands to type; they have not been tested on Windows yet.
+- **[Sample texts](exemplos)**: provide a ready-made first request and a made-up document, with the correct answer for you to compare.
+- **[Real test results](verificacao/STATUS.md)**: show what the AI got right and wrong on Linux, including the math it got wrong in a document.
+- **[Kit contract (in Portuguese)](docs/CONTRATO.md)**: explains what the kit does with your data and what it does not protect against, such as viruses and screen recording.
+- **[Program tests](tests/test_kit.py)**: check 14 behaviors with a simulated AI, such as rejecting a remote model and an empty answer.
+
 ## Linux: chat with network access blocked for the process
 
 After preparing the weights, install these two system tools if they are missing:
